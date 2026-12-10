@@ -41,4 +41,10 @@ The following commands allow you to build and compile your widget:
 * `npm run upload`: creates a build, and uploads the extension zip to the thingworx server configured in `package.json`. The build is created for developement, with source-maps enabled.
 * `npm run watch`: watches the source files, and whenever they change, do a build.
 
-#This Extension is provided as-is and without warranty or support. It is not part of the PTC product suite. This project is licensed under the terms of the MIT license
+<!-- VELOTIC-LEGAL-START (INTERIM) -->
+### Disclaimer
+This sample code is not a Velotic product, is not supported by Velotic, and has not been reviewed for security. Velotic will not accept support cases for it and has no obligation to maintain, update or fix it. It was written for specific product versions at a specific point in time and may not work with other versions. You assume all risk of using it, including security risk.
+
+### License
+This component is distributed under the ISC License. See [LICENSE.MD](LICENSE.MD) for the full license terms, original copyright holder, and permission notice.
+<!-- VELOTIC-LEGAL-END -->
